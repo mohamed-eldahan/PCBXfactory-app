@@ -1,0 +1,11 @@
+# Streamlit Community Cloud, Python 3.12, CPU only.
+#
+# The CPU wheel index keeps torch at ~200 MB instead of pulling the CUDA build
+# and its 2-3 GB of nvidia-* packages, which the free tier cannot hold.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.49
+torch==2.9.1+cpu
+torchvision==0.24.1+cpu
+ultralytics==8.4.234
+reportlab>=4.0

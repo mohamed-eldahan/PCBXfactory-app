@@ -1,0 +1,4 @@
+# Optional. Community Cloud sets the options it needs and overrides these where they clash.
+# The only reason to keep this file is to pin the upload cap for large board photos.
+[server]
+maxUploadSize = 200
